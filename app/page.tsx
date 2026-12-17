@@ -48,7 +48,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
   return (
     <main className="mx-auto flex max-w-5xl flex-col gap-4 p-2 sm:p-6">
       <header className="flex flex-col gap-2">
-        <h1 className="text-xl font-bold sm:text-2xl">우리 가족 달력</h1>
+        <h1 className="text-xl font-bold sm:text-2xl">📅 우리 가족 달력</h1>
         <MemberLegend />
       </header>
 
